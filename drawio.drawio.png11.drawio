@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="3tsWjmYKNrKZn-BjqMlN">
+    <mxGraphModel dx="636" dy="1895" grid="1" gridSize="27" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-8" edge="1" parent="1" source="ZT-BdPvRFaPrGXWz_LCs-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=27;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="80.00000000000023" as="sourcePoint" />
+            <mxPoint x="410" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-5" edge="1" parent="1" source="ZT-BdPvRFaPrGXWz_LCs-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=27;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZT-BdPvRFaPrGXWz_LCs-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=27;fontColor=#1B1F24;fillColor=#F3EEFF;rotation=0;" value="a,b(a=0,b=0) ni kiritish" vertex="1">
+          <mxGeometry height="80" width="324" x="252" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-13" edge="1" parent="1" source="ZT-BdPvRFaPrGXWz_LCs-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=27;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZT-BdPvRFaPrGXWz_LCs-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=27;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Y=a+b K=a*b A=a**2 B=b**2" vertex="1">
+          <mxGeometry height="70" width="324" x="252" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-16" edge="1" parent="1" source="ZT-BdPvRFaPrGXWz_LCs-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=27;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZT-BdPvRFaPrGXWz_LCs-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=27;fontColor=#1B1F24;fillColor=#F3EEFF;rotation=0;" value="Y,K,A,B ni chiqarish" vertex="1">
+          <mxGeometry height="80" width="180" x="324" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=27;fontColor=#1B1F24;fillColor=#EEF4FF;rotation=0;" value="Tugatish" vertex="1">
+          <mxGeometry height="120" width="200" x="314" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-21" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=27;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="150" as="sourcePoint" />
+            <mxPoint x="410" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-23" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=27;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZT-BdPvRFaPrGXWz_LCs-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="80.00000000000023" as="sourcePoint" />
+            <mxPoint x="410" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT-BdPvRFaPrGXWz_LCs-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=27;fontColor=#1B1F24;fillColor=#EEF4FF;rotation=0;" value="Boshlash" vertex="1">
+          <mxGeometry height="135" width="200" x="310" y="27" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
